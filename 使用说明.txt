@@ -1,0 +1,13 @@
+激战 2 插件简体中文语言包
+
+适用于 arcdps 和 Killproof.me，请先安装对应插件。
+
+1. 退出游戏。如果已经有自定义语言文件，先备份 addons/arcdps 下的对应文件。
+2. 把解压后的 addons 文件夹合并到《激战 2》安装目录。
+3. 启动游戏。在 Killproof.me 的语言设置中选择“简体中文(EzGame)”。
+
+如果中文显示为方框，把支持中文的 TTF 字体放入 addons/arcdps，
+命名为 arcdps_font.ttf，然后重启游戏。
+
+下载与反馈
+https://github.com/ezgame-cc/ezgame-cc-gw2-addons-chinese-translation
