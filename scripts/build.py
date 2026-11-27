@@ -67,7 +67,11 @@ def build_arc():
         if text and not translated[key]:
             raise ValueError(f"arcdps: empty translation {key}")
         check_tokens(text, translated[key], f"arcdps {key}")
-    text = "[lang]\n; EzGame 简体中文,官方模板获取日期:2026-09-30\n"
+    text = (
+        "[lang]\n"
+        "url=https://raw.githubusercontent.com/ezgame-cc/ezgame-cc-gw2-addons-chinese-translation/refs/heads/master/dist/addons/arcdps/arcdps_lang.ini\n"
+        "; EzGame 简体中文,官方模板获取日期:2026-09-30\n"
+    )
     text += "\n".join(f"{key}={translated[key]}" for key in sorted(source)) + "\n"
     # Arc explicitly requires UTF-16 with BOM, unlike the extension INI files.
     (OUTPUT / ARC_FILENAME).write_bytes(b"\xff\xfe" + text.replace("\n", "\r\n").encode("utf-16-le"))
